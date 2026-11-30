@@ -1,0 +1,9 @@
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+.DS_Store
+notebooks/made/
+notebooks/next_seconds/
+notebooks/catboost_info/
+notebooks/*.zip
