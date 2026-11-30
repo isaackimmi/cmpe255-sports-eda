@@ -2,15 +2,15 @@
 
 ## Databricks Agent Mode
 
-Use the raw NBA shot log as the attached dataset or table. Give the agent these prompts in order and preserve the returned code, chart, and table with the run. The live agent session is pending workspace access.
+The draft Databricks dashboard shows the shooting-percentage chart and the attempt count for each defender-distance group. The table below reproduces the counts independently from the shot log. All four attempt counts match. Exact makes and percentages come from the notebook. The screenshot shows the bar heights and attempt counts.
 
-1. Inspect the columns and explain how to identify a three-point attempt, its result, shot distance, and nearest-defender distance. Check missing values, impossible distances, and duplicate shot records.
-2. For recorded three-point attempts taken from 23 through 26 feet inclusive, compare shooting percentage for nearest-defender distances of [0, 2), [2, 4), [4, 6), and [6, infinity) feet. Report attempts, makes, and shooting percentage for each group. Plot the percentages and label the sample sizes. Show the code or query.
-3. Check an attempt exactly four feet from its defender. Explain where it belongs. Does the comparison demonstrate that moving a defender causes the observed change? Identify a plausible confounding factor and explain how to check it.
+![Genie dashboard with four shooting-percentage bars, attempt counts, and follow-up explanation](genie-dashboard.png)
+
+The investigation asked Genie to group three-pointers taken from 23 through 26 feet by nearest-defender distance, report shooting percentages, and visualize the comparison. In the follow-up, Genie placed an exactly four-foot observation in the four-to-under-six group. It identified shot selection, shooter skill, clock pressure, and tracking precision as limits on interpretation. The underlying SQL is not visible in this capture.
 
 ## Independent pandas check
 
-The final cell of the NBA notebook computes these values directly from the Kaggle snapshot. Use them to verify the live agent output.
+The defender-distance section of the NBA notebook computes these values from the Kaggle snapshot.
 
 | Defender distance | Attempts | Makes | Make percentage |
 |---|---:|---:|---:|

@@ -4,7 +4,7 @@
 |---|---|---|
 | Part 1 · Tabular classification | [NBA shot quality](notebooks/01_nba_shot_quality.ipynb) | How well do tracking measurements available at release predict a make? |
 | Part 1 · Time-series regression | [Formula 1 next-lap pace](notebooks/02_f1_next_lap.ipynb) | Can recent pace beat the preceding lap as a forecast? |
-| Part 2 · Agentic EDA | [Databricks prompts and independent check](agent/databricks-investigation.md) | How does three-point accuracy vary with defender distance? |
+| Part 2 · Agentic EDA | [Genie dashboard and verified counts](agent/databricks-investigation.md) | How does three-point accuracy vary with defender distance? |
 
 ## Run the notebooks
 

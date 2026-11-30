@@ -1,6 +1,6 @@
 # Sports EDA · recording script
 
-Target 10–15 minutes combined. Stage directions are silent. Part 1 is ready to rehearse after checking the saved outputs. Finish Part 2 against the live agent session before recording its demonstration.
+Target 10–15 minutes combined. Stage directions are silent. Use the executed notebooks and the saved Genie dashboard during rehearsal.
 
 ## 0:00–0:45 · Two predictions
 
@@ -50,15 +50,17 @@ The breakdown underneath gives a more interesting answer. There were 785 example
 
 ## 8:50–12:30 · Agent walkthrough and independent check
 
-*Begin the second video in the live Databricks workspace. Show the actual prompt, generated query, result, and chart. Verify the filter and output before using this section. Describe any discrepancy you actually observe.*
+*Begin the second video in the live Databricks workspace. Show the four bars and the Attempts column in the draft dashboard.*
 
 For the agent investigation, I narrowed the basketball question. If I compared every shot in the file, a layup and a long three could end up in the same defender-distance group. Here I ask for three-pointers from 23 through 26 feet. Within that range I divide attempts according to how far away the closest defender was. I ask the agent to give me both makes and attempts so I can check the percentages myself.
 
-*Show the agent’s filtering and grouping code. Trace where a defender exactly four feet away is counted. Open the final NBA notebook section.*
+*Show Genie’s explanation of the four-foot boundary. Open the final NBA notebook section.*
 
 My independent pandas calculation gives me a way to test the agent’s answer. For the tightest group, I count 76 makes in 318 attempts. That works out to 23.90 percent. For the widest group, I count 3,772 makes in 9,701 attempts, or 38.88 percent. I also check the two middle groups. An exact four-foot observation belongs in the four-to-under-six group. A difference in that boundary could change the counts even if the percentages looked almost identical.
 
-*Compare each displayed count with the independent table. State which counts match. If any differ, show the responsible filter or the unresolved difference.*
+*Point to the four attempt counts on the dashboard.*
+
+Reading left to right, the groups contain 318, 4,008, 10,102, and 9,701 shots. All four match my notebook. The bars rise across the four groups, and the exact percentages in my notebook give the size of that difference.
 
 There are about fifteen percentage points between the endpoints in this sample. But the tightest group has only 318 attempts, and shooters do not take equally difficult shots in every situation. The shooter, the shot clock, and how the player created the shot could all differ between groups. This evidence tells me what happened on the recorded attempts. A useful follow-up would compare similar shots by the same player and check how much of the gap remains.
 
