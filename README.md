@@ -19,8 +19,6 @@ Use a Python 3.12 Jupyter or Colab runtime. Open a notebook and run the cells in
 
 The Part 1 and Part 2 YouTube recordings are pending.
 
-[Timed recording script](recording/walkthrough.md)
-
 ## Held-out results
 
 The NBA random forest achieved 0.66 log loss on 17,928 attempts. The constant-probability baseline scored 0.69. On 26,109 consecutive Formula 1 lap pairs in 2024, the forest averaged 8.81 seconds of error and carrying the current lap forward averaged 7.97 seconds. On the 785 pairs whose following lap included a pit stop, the forest reduced the error from 29.28 to 21.66 seconds.
