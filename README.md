@@ -17,7 +17,7 @@ Use a Python 3.12 Jupyter or Colab runtime. Open a notebook and run the cells in
 
 ## Walkthroughs
 
-The Part 1 and Part 2 YouTube recordings are pending.
+[Watch the Part 1 and Part 2 walkthrough on YouTube (13:32)](https://youtu.be/aGjQWjdopWg)
 
 ## Held-out results
 
